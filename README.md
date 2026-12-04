@@ -56,4 +56,8 @@ JLCPCB files. **It overwrites both KiCad files, including any manual edits.**
 Needs KiCad 10 (`kicad-cli` + `pcbnew` Python module), Java 25+, and the Freerouting jar
 at `~/.local/share/freerouting/freerouting-2.6.0.jar` (or set `FREEROUTING_JAR`).
 
+## License
+
+MIT, covering the hardware design files, generated outputs and scripts. See [LICENSE](LICENSE).
+
 Toby Wenman, 2026
