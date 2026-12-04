@@ -1,0 +1,15 @@
+# KiCad per-user / generated state
+*.kicad_prl
+.history/
+*-backups/
+fp-info-cache
+*.lck
+\#auto_saved_files#
+_autosave-*
+*.bak
+
+# Python
+__pycache__/
+
+# Third-party documents (copyrighted, kept locally only)
+docs/*.pdf
