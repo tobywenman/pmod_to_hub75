@@ -3,6 +3,12 @@
 Plugs into two adjacent 12-pin Pmod ports (designed for the Digilent Arty A7) and drives a
 HUB75 RGB LED matrix panel.
 
+![3D render of the PMOD to HUB75 adapter](images/board_3d.png)
+
+| Top | Bottom |
+|---|---|
+| ![Top view](images/board_top.png) | ![Bottom view](images/board_bottom.png) |
+
 - 14 signals (R1 G1 B1 R2 G2 B2, A-E, CLK, LAT, OE) buffered 3.3 V -> 5 V by two
   SN74AHCT245 (TSSOP-20), with 33R series termination on every line.
 - On-board TPS61222 boost makes 5 V for the buffers from the Pmod 3.3 V.
@@ -34,6 +40,7 @@ HUB75 RGB LED matrix panel.
 | `tools/route.py` | Autoroute with Freerouting, refill zones, stitch isolated GND islands |
 | `tools/check.py` | Verify KiCad's netlist matches `design.py` |
 | `tools/jlc.py` | JLCPCB Gerbers/drill zip, BOM and CPL (with rotation/position fixes) |
+| `tools/render_images.sh` | Re-render the README images in `images/` |
 | `jlcpcb/` | Generated JLCPCB order files + ordering notes |
 | `docs/` | Local copy of the Digilent Pmod interface spec (not in git; get it from digilent.com) |
 
